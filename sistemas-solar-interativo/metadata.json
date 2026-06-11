@@ -1,0 +1,6 @@
+{
+  "name": "Sistema Solar Interativo",
+  "description": "Um planetário tridimensional e interativo do nosso Sistema Solar, com física orbital ajustável, trilha sonora sintetizada em tempo real e guias holográficos detalhados para cada planeta.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
